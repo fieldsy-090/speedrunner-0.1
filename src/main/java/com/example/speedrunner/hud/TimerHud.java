@@ -36,7 +36,7 @@ public final class TimerHud {
     public static void render(GuiGraphicsExtractor g, boolean preview) {
         Minecraft mc = Minecraft.getInstance();
         ModConfig cfg = ModConfig.get();
-        if (!preview && (!cfg.timerEnabled || mc.player == null || mc.options.hideGui)) {
+        if (!preview && (!cfg.timerEnabled || mc.player == null || mc.gui.hud.isHidden())) {
             return;
         }
         long ms = (preview && RunTimer.state() == RunTimer.State.IDLE) ? SAMPLE_MS : RunTimer.elapsedMs();
