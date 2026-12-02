@@ -1,0 +1,8 @@
+{
+  "key.category.speedrunner.main": "SpeedRunner",
+  "key.speedrunner.start_pause": "Start / Pause timer",
+  "key.speedrunner.split": "Split",
+  "key.speedrunner.reset": "Reset timer",
+  "key.speedrunner.money_toggle": "Show / hide money panel",
+  "key.speedrunner.open_menu": "Open SpeedRunner menu"
+}

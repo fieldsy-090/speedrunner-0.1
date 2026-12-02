@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "speedrunner",
+  "version": "1.0.0",
+  "name": "SpeedRunner",
+  "description": "A customizable speedrun timer and a live SMP money tracker. Client-side only.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.speedrunner.SpeedRunnerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
