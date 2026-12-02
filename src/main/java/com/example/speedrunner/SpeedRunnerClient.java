@@ -42,15 +42,15 @@ public class SpeedRunnerClient implements ClientModInitializer {
 
         KeyMapping.Category category = KeyMapping.Category.register(id("main"));
         startPauseKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.speedrunner.start_pause", InputConstants.Type.KEYSYM, InputConstants.KEY_F6, category));
+                "key.speedrunner.start_pause", InputConstants.KEY_F6, category));
         splitKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.speedrunner.split", InputConstants.Type.KEYSYM, InputConstants.KEY_F7, category));
+                "key.speedrunner.split", InputConstants.KEY_F7, category));
         resetKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.speedrunner.reset", InputConstants.Type.KEYSYM, InputConstants.KEY_F8, category));
+                "key.speedrunner.reset", InputConstants.KEY_F8, category));
         moneyKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.speedrunner.money_toggle", InputConstants.Type.KEYSYM, InputConstants.KEY_F9, category));
+                "key.speedrunner.money_toggle", InputConstants.KEY_F9, category));
         menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.speedrunner.open_menu", InputConstants.Type.KEYSYM, InputConstants.KEY_RSHIFT, category));
+                "key.speedrunner.open_menu", InputConstants.KEY_RSHIFT, category));
 
         HudElementRegistry.attachElementBefore(VanillaHudElements.CHAT, id("timer"),
                 (graphics, delta) -> TimerHud.render(graphics, false));
