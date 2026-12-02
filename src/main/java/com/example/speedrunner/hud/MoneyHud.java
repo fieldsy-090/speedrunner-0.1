@@ -6,8 +6,6 @@ import java.util.Locale;
 
 import com.example.speedrunner.config.ModConfig;
 import com.example.speedrunner.money.MoneyTracker;
-
-import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -31,14 +29,14 @@ public final class MoneyHud {
         Minecraft mc = Minecraft.getInstance();
         ModConfig cfg = ModConfig.get();
 
-        long now = Util.getMillis();
+        long now = System.currentTimeMillis();
         float dt = lastMs == 0 ? 0 : (now - lastMs);
         lastMs = now;
         float target = cfg.moneyEnabled ? 1f : 0f;
         slide += Mth.clamp(target - slide, -dt / 250f, dt / 250f);
 
         if (!preview) {
-            if (mc.player == null || mc.options.hideGui || slide <= 0.001f) {
+            if (mc.player == null || mc.gui.hud.isHidden() || slide <= 0.001f) {
                 return;
             }
         }
